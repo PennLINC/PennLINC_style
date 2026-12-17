@@ -4,7 +4,7 @@ title: Title and Abstract
 nav_order: 3
 ---
 
-# PennLINC writing guide: Title and Abstract
+# PennLINC Writing Style Guide: Title and Abstract
 {: .no_toc}
 
 *Updated 2026-12-14*

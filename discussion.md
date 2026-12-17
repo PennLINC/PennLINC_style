@@ -4,7 +4,7 @@ title: Discussion
 nav_order: 6
 ---
 
-# PennLINC writing guide: Discussion
+# PennLINC Writing Style Guide: Discussion
 {: .no_toc}
 
 *Updated 2026-12-14*

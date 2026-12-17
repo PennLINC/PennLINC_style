@@ -4,7 +4,7 @@ title: Introduction
 nav_order: 4
 ---
 
-# PennLINC writing guide: Introduction
+# PennLINC Writing Style Guide: Introduction
 {: .no_toc}
 
 *Updated 2026-12-14*
