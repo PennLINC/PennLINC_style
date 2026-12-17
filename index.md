@@ -28,8 +28,7 @@ Lab papers that show the style in practice. The PDFs are shared under each publi
 
 - Luo et al. (2026). Two axes of white matter development. *Nature Communications*. [PDF](https://github.com/PennLINC/PennLINC_style/raw/main/exemplars/Luo_2026_NatCommun.pdf) · [PMC12929777](https://pmc.ncbi.nlm.nih.gov/articles/PMC12929777/)
 - Sydnor et al. (2025). Human thalamocortical structural connectivity develops in line with a hierarchical axis of cortical plasticity. *Nature Neuroscience*. [PDF](https://github.com/PennLINC/PennLINC_style/raw/main/exemplars/Sydnor_2025_NatNeurosci.pdf) · [PMC12321582](https://pmc.ncbi.nlm.nih.gov/articles/PMC12321582/)
-- Shafiei et al. (2025). Reproducible Brain Charts: An open data resource for mapping brain development and its associations with mental health. *Neuron*. [PMC12950001](https://pmc.ncbi.nlm.nih.gov/articles/PMC12950001/)
-- Meisler et al. (2026). Highly replicable multisite patterns of adolescent white matter maturation. *Neuron*. [doi:10.1016/j.neuron.2026.09.021](https://doi.org/10.1016/j.neuron.2026.09.021)
+- Meisler et al. (2026). Highly replicable multisite patterns of adolescent white matter maturation. *Neuron*, in press. [Journal](https://doi.org/10.1016/j.neuron.2026.09.021) · [Preprint](https://doi.org/10.64898/2026.04.18.719321)
 - Zhao et al. (2023). ModelArray: An R package for statistical analysis of fixel-wise data. *NeuroImage*. [PDF](https://github.com/PennLINC/PennLINC_style/raw/main/exemplars/Zhao_2023_NeuroImage.pdf) · [PMC10119782](https://pmc.ncbi.nlm.nih.gov/articles/PMC10119782/)
 
 Suggested edits are welcome as an issue or a pull request on this site's GitHub repository.
