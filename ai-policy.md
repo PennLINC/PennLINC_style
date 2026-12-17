@@ -15,6 +15,8 @@ nav_order: 8
 1. TOC
 {:toc}
 
+**Full guide download:** to give an AI tool the whole style guide as context, download it as one file: [PennLINC_Writing_Style_Guide.md](../downloads/PennLINC_Writing_Style_Guide.md){: download="PennLINC_Writing_Style_Guide.md" }.
+
 ## Why we have this policy
 
 - Writing a paper or a grant reflects your thought process as a scientist. It forces you to define your question and specify the goal; it requires clear identification of gaps that you seek to fill. Importantly, it forces you to transform a sometimes-complex set of results into a coherent narrative that a human can grasp. We learn by writing clearly, and unclear writing often reflects a muddy thought process.
