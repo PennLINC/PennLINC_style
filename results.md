@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Results and figure legends
+title: Results and Figure Legends
 nav_order: 5
 ---
 
-# PennLINC writing guide: Results and figure legends
+# PennLINC Writing Style Guide: Results and Figure Legends
 {: .no_toc}
 
 *Updated 2026-12-15*

@@ -4,7 +4,7 @@ title: Methods
 nav_order: 7
 ---
 
-# PennLINC writing guide: Methods
+# PennLINC Writing Style Guide: Methods
 {: .no_toc}
 
 *Updated 2026-12-15*

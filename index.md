@@ -4,16 +4,16 @@ title: Home
 nav_order: 1
 ---
 
-# PennLINC writing guide
+# PennLINC Writing Style Guide
 
 This is the PennLINC lab's house style for writing papers. It is written to teach lab members how we write.
 
 Start with the **General** guide, which covers rules for every section of a paper. Then use the guide for the section you are working on:
 
-- [General (all sections)](general/): sentences and paragraphs, whole-paper structure, claim language, words to watch, and citations.
+- [General (All Sections)](general/): sentences and paragraphs, whole-paper structure, claim language, words to watch, and citations.
 - [Title and Abstract](abstract/)
 - [Introduction](introduction/)
-- [Results and figure legends](results/)
+- [Results and Figure Legends](results/)
 - [Discussion](discussion/)
 - [Methods](methods/)
 

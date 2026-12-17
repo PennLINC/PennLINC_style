@@ -1,4 +1,4 @@
-# PennLINC writing guide
+# PennLINC Writing Style Guide
 
 House style for writing papers in the PennLINC lab. The site is built with GitHub Pages and the [Just the Docs](https://just-the-docs.com) theme.
 
