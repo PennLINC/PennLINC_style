@@ -22,3 +22,5 @@ exclude:
   - LICENSE
   - Gemfile
   - Gemfile.lock
+  - scripts
+  - exemplars

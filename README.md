@@ -5,3 +5,5 @@ House style for writing papers in the PennLINC lab. The site is built with GitHu
 Each page is a Markdown file in this folder (`general.md`, `abstract.md`, `introduction.md`, `results.md`, `discussion.md`, `methods.md`). To change a page, edit its file and open a pull request. The site rebuilds a minute or two after a change is merged into `main`.
 
 Content is licensed under [CC BY 4.0](LICENSE).
+
+After editing any page, run `python3 scripts/build_full_guide.py` to rebuild the one-file download in `downloads/`.
