@@ -91,7 +91,7 @@ nav_order: 2
 
 - Give the AI all of the guides (or the webpage) as context. The rules below apply to every AI revision, whatever section it touches.
 
-- For trainee drafts, the AI gives comments only. It does not edit or rewrite the text, even with tracked changes (see the lab's AI policy). The rules below also apply to its comments and suggestions.
+- For trainee drafts, the AI gives comments only. It does not edit or rewrite the text, even with tracked changes (see the [Guidelines for AI Use in Writing](../ai-policy/)). The rules below also apply to its comments and suggestions.
 
 - Never change numbers, statistics, sample sizes, citations, figure callouts, gene or region names, or the locked-terms list.
 

@@ -13,9 +13,10 @@ Start with the **General** guide, which covers rules for every section of a pape
 - [General (All Sections)](general/): sentences and paragraphs, whole-paper structure, claim language, words to watch, and citations.
 - [Title and Abstract](abstract/)
 - [Introduction](introduction/)
+- [Methods](methods/)
 - [Results and Figure Legends](results/)
 - [Discussion](discussion/)
-- [Methods](methods/)
+- [Guidelines for AI Use in Writing](ai-policy/)
 
 Suggested edits are welcome as an issue or a pull request on this site's GitHub repository.
 
