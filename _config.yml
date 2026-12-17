@@ -1,0 +1,24 @@
+title: PennLINC Writing Guide
+description: House style for writing papers in the PennLINC lab
+baseurl: "/PennLINC_style"
+url: "https://pennlinc.github.io"
+permalink: pretty
+
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+search:
+  heading_level: 2
+
+aux_links:
+  "PennLINC Lab Manual": "https://pennlinc.github.io/"
+
+footer_content: "Shared under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
