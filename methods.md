@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Methods
-nav_order: 7
+nav_order: 5
 ---
 
 # PennLINC Writing Style Guide: Methods

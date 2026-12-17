@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Results and Figure Legends
-nav_order: 5
+nav_order: 6
 ---
 
 # PennLINC Writing Style Guide: Results and Figure Legends
