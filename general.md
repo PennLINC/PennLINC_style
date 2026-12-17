@@ -91,13 +91,15 @@ nav_order: 2
 
 - Give the AI all of the guides (or the webpage) as context. The rules below apply to every AI revision, whatever section it touches.
 
+- For trainee drafts, the AI gives comments only. It does not edit or rewrite the text, even with tracked changes (see the lab's AI policy). The rules below also apply to its comments and suggestions.
+
 - Never change numbers, statistics, sample sizes, citations, figure callouts, gene or region names, or the locked-terms list.
 
 - Never strengthen a claim. Do not move a verb up the claim-language list, and do not add “novel”, “first” or “critical”.
 
 - Do not add synonyms for a defined term to vary the wording.
 
-- Mark every change with tracked changes or a diff, and give a one-line reason for any change to meaning rather than style.
+- Where the AI is allowed to edit, mark every change with tracked changes or a diff, and give a one-line reason for any change to meaning rather than style.
 
 - Strip the AI-style words in the watch list above.
 
