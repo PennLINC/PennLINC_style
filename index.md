@@ -23,6 +23,11 @@ Start with the **General** guide, which covers rules for every section of a pape
 
 - **Full guide in one file:** [PennLINC_Writing_Style_Guide.txt](downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" }. Every page of this site combined, ready to attach to an AI tool as context.
 
+## Resources
+
+- Lorelei Lingard's ["The Writer's Craft"](https://link.springer.com/article/10.1007/s40037-015-0176-x) series in *Perspectives on Medical Education*: short, practical essays on academic writing. The link goes to the series introduction.
+- Todd Rogers and Jessica Lasky-Fink, [*Writing for Busy Readers*](https://www.penguinrandomhouse.com/books/706548/writing-for-busy-readers-by-todd-rogers-and-jessica-lasky-fink/) (2023).
+
 ## Exemplar papers
 
 Lab papers that show the style in practice. The PDFs are shared under each publisher's open-access license (see [exemplars](https://github.com/PennLINC/PennLINC_style/tree/main/exemplars)).
