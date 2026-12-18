@@ -8,6 +8,7 @@ authors:
     affiliation: University of Pennsylvania
     orcid: "https://orcid.org/0000-0001-7072-9399"
 version: "1.0"
+doi: 10.5281/zenodo.25390512
 date-released: "2026-12-18"
 license: CC-BY-4.0
 url: "https://pennlinc.github.io/PennLINC_style/"

@@ -43,7 +43,9 @@ Lab papers that show the style in practice. The PDFs are shared under each publi
 
 If you use or adapt this guide, please cite it:
 
-> Satterthwaite, T. D. (2026). *PennLINC Writing Style Guide* (Version 1.0). https://pennlinc.github.io/PennLINC_style/
+> Satterthwaite, T. D. (2026). *PennLINC Writing Style Guide*. Zenodo. https://doi.org/10.5281/zenodo.25390512
+
+This DOI always points to the latest version of the guide. Each release also has its own DOI, listed on the [Zenodo record](https://doi.org/10.5281/zenodo.25390512), if you need to cite a specific version.
 
 You can also get the citation in APA or BibTeX format from the **Cite this repository** button on the [GitHub repository](https://github.com/PennLINC/PennLINC_style) page.
 
