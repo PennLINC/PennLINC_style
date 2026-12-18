@@ -14,6 +14,7 @@ ORDER = [
     "results.md",
     "discussion.md",
     "coauthor-comments.md",
+    "responding-to-reviews.md",
     "ai-policy.md",
 ]
 OUT = pathlib.Path("downloads/PennLINC_Writing_Style_Guide.txt")
