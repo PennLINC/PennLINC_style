@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Guidelines for AI Use in Writing
-nav_order: 8
+nav_order: 9
 ---
 
 # PennLINC Writing Style Guide: Guidelines for AI Use in Writing

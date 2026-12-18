@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Instructions for AI Review
-nav_order: 9
+nav_order: 10
 ---
 
 # PennLINC Writing Style Guide: Instructions for AI Review of a Draft
