@@ -35,7 +35,7 @@ nav_order: 3
 
 - Sentences 3–4: Approach. Say what was done, usually beginning “Here, we…”. Give total n, age range, the number of independent datasets, and specify whether the analysis was pre-registered.
 
-- Sentences 5–6: Main result(s). State the primary finding directly. If there are two or three findings, number them (“First,… Second,…”), one sentence each, and make sure all serve one central claim.
+- Sentences 5–6: Main result(s). State the primary finding directly. If there are two or three findings, present them with one sentence each, and make sure all serve one central claim.
 
 - Sentences 7–8: What it adds. Clearly explain how the result changes, sharpens, or extends prior understanding.
 
