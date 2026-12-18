@@ -17,7 +17,7 @@ nav_order: 2
 
 ## Purpose
 
-- Rules that apply to every section, plus the parts of a paper that the four section guides do not cover: title-to-figure consistency, claim language, and citations.
+- Rules that apply to every section, plus the parts of a paper that the five section guides do not cover: whole-paper structure, field-specific language, words to watch, punctuation and citations.
 
 ## Sentences
 
@@ -69,11 +69,11 @@ nav_order: 2
 
 - One spine. The same two to four findings should appear in the same order and the same words in the abstract, the intro’s predictions, the Results subheadings, the Discussion’s first paragraph and the figures. Avoid drift in how they are discussed and explained, but also avoid exact same language (e.g., cut and paste).
 
-- Draft from the figures out. The paper’s narrative should be evident and accessible from the abstract, draft figures, and figure legends. Always start here; good to get Ted + second author to review these before writing main text prose.
+- Draft from the figures out. The paper’s narrative should be evident and accessible from the abstract, draft figures, and figure legends. Always start here; it is good to get Ted + second author to review these before writing main text prose.
 
 - Lock one term per concept. If the paper says “S–A axis”, it should not also say “sensorimotor–association gradient” for the same thing.
 
-- Ration acronyms. Acronyms reduce readability. Define an acronym only if it is used at least four-five times and saves syllables, not just letters.
+- Ration acronyms. Acronyms reduce readability. Define an acronym only if it is used at least four or five times and saves syllables, not just letters.
 
 - Keep the signposts. “Here, we…”, “As described below,”, “Having established X, we next…” and “Together, these results…” carry the reader through the paper. They are not needless words.
 
@@ -91,7 +91,7 @@ nav_order: 2
 
 - “Significant” is reserved for statistics.
 
-- Effect sizes. Report every key effect as a size with its uncertainty, in a unit a reader can easily grasp (variance explained, years of age, a standardized difference; consider using RESI). Describe size with words like “large” or “small”, not “significant”, and say plainly when an effect is small but reliable: in large samples, most replicable brain–behavior correlations are below r = 0.2.
+- Effect sizes. Report every key effect as a size with its uncertainty, in a unit a reader can easily grasp (variance explained, years of age, a standardized difference; consider using the robust effect size index, RESI). Describe size with words like “large” or “small”, not “significant”, and say plainly when an effect is small but reliable: in large samples, most replicable brain–behavior correlations are below r = 0.2.
 
 - One hedge per claim, matched to the design (not “may potentially suggest a possible role”).
 
@@ -101,13 +101,13 @@ nav_order: 2
 
 ## Word watch list
 
-- Lab tics: We tend to over-use these; would count and use sparingly. “critical/critically” (about 5 per paper; that is too many!), and “Notably”, “Importantly”, “Critically” as sentence openers.
+- Lab tics: we tend to overuse these, so count them and use them sparingly: “critical/critically” (about 5 per paper; that is too many!), and “Notably”, “Importantly”, “Critically” as sentence openers.
 
 - Potentially-condescending adverbs: “clearly”, “obviously”, “interestingly”. Usually the sentence is better with no adverb at all.
 
 - Novelty claims: “novel”, “first”, “to our knowledge”. Avoid claims of primacy.
 
-- Avoid AI-style: words include delve, pivotal, intricate, landscape, realm, tapestry, showcase, multifaceted, “it is important to note”. Ted has loved em-dashes (and semicolons) since before AI made them uncool -- but in the current era should be limited.
+- Avoid AI-style: words include delve, pivotal, intricate, landscape, realm, tapestry, showcase, multifaceted, “it is important to note”. Ted has loved em-dashes (and semicolons) since before AI made them uncool, but in the current era they should be limited.
 
 ## Punctuation
 
@@ -117,7 +117,7 @@ nav_order: 2
 
 ## Citations
 
-- Good citation practice is both important and time consuming – skimping on time spent citing is a common failure mode, reducing both learning and scholarship.
+- Good citation practice is both important and time-consuming – skimping on time spent citing is a common failure mode, reducing both learning and scholarship.
 
 - AI can be great for finding citations but is not always great at interpreting figures; it is not a replacement for careful reading.
 

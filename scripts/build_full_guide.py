@@ -31,7 +31,7 @@ def clean(text):
     text = re.sub(r"\n## Table of contents\n\{: \.no_toc \.text-delta \}\n\n1\. TOC\n\{:toc\}\n", "\n", text)
     text = re.sub(r"^\*\*Full guide download:\*\*.*\n", "", text, flags=re.M)  # link to this file
     text = re.sub(r"^\{:.*\}\s*$\n?", "", text, flags=re.M)  # kramdown attribute lines
-    text = re.sub(r"\]\(\.\./([a-z-]+)/\)", r"](https://pennlinc.github.io/PennLINC_style/\1/)", text)
+    text = re.sub(r"\]\(\.\./([a-z-]+)/(#[a-z0-9-]+)?\)", r"](https://pennlinc.github.io/PennLINC_style/\1/\2)", text)
     text = re.sub(r"^(#+) ", r"#\1 ", text, flags=re.M)  # demote headings one level
     return re.sub(r"\n{3,}", "\n\n", text).strip() + "\n"
 

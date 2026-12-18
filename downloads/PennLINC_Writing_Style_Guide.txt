@@ -9,7 +9,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### Purpose
 
-- Rules that apply to every section, plus the parts of a paper that the four section guides do not cover: title-to-figure consistency, claim language, and citations.
+- Rules that apply to every section, plus the parts of a paper that the five section guides do not cover: whole-paper structure, field-specific language, words to watch, punctuation and citations.
 
 ### Sentences
 
@@ -61,11 +61,11 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - One spine. The same two to four findings should appear in the same order and the same words in the abstract, the intro’s predictions, the Results subheadings, the Discussion’s first paragraph and the figures. Avoid drift in how they are discussed and explained, but also avoid exact same language (e.g., cut and paste).
 
-- Draft from the figures out. The paper’s narrative should be evident and accessible from the abstract, draft figures, and figure legends. Always start here; good to get Ted + second author to review these before writing main text prose.
+- Draft from the figures out. The paper’s narrative should be evident and accessible from the abstract, draft figures, and figure legends. Always start here; it is good to get Ted + second author to review these before writing main text prose.
 
 - Lock one term per concept. If the paper says “S–A axis”, it should not also say “sensorimotor–association gradient” for the same thing.
 
-- Ration acronyms. Acronyms reduce readability. Define an acronym only if it is used at least four-five times and saves syllables, not just letters.
+- Ration acronyms. Acronyms reduce readability. Define an acronym only if it is used at least four or five times and saves syllables, not just letters.
 
 - Keep the signposts. “Here, we…”, “As described below,”, “Having established X, we next…” and “Together, these results…” carry the reader through the paper. They are not needless words.
 
@@ -83,7 +83,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - “Significant” is reserved for statistics.
 
-- Effect sizes. Report every key effect as a size with its uncertainty, in a unit a reader can easily grasp (variance explained, years of age, a standardized difference; consider using RESI). Describe size with words like “large” or “small”, not “significant”, and say plainly when an effect is small but reliable: in large samples, most replicable brain–behavior correlations are below r = 0.2.
+- Effect sizes. Report every key effect as a size with its uncertainty, in a unit a reader can easily grasp (variance explained, years of age, a standardized difference; consider using the robust effect size index, RESI). Describe size with words like “large” or “small”, not “significant”, and say plainly when an effect is small but reliable: in large samples, most replicable brain–behavior correlations are below r = 0.2.
 
 - One hedge per claim, matched to the design (not “may potentially suggest a possible role”).
 
@@ -93,13 +93,13 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### Word watch list
 
-- Lab tics: We tend to over-use these; would count and use sparingly. “critical/critically” (about 5 per paper; that is too many!), and “Notably”, “Importantly”, “Critically” as sentence openers.
+- Lab tics: we tend to overuse these, so count them and use them sparingly: “critical/critically” (about 5 per paper; that is too many!), and “Notably”, “Importantly”, “Critically” as sentence openers.
 
 - Potentially-condescending adverbs: “clearly”, “obviously”, “interestingly”. Usually the sentence is better with no adverb at all.
 
 - Novelty claims: “novel”, “first”, “to our knowledge”. Avoid claims of primacy.
 
-- Avoid AI-style: words include delve, pivotal, intricate, landscape, realm, tapestry, showcase, multifaceted, “it is important to note”. Ted has loved em-dashes (and semicolons) since before AI made them uncool -- but in the current era should be limited.
+- Avoid AI-style: words include delve, pivotal, intricate, landscape, realm, tapestry, showcase, multifaceted, “it is important to note”. Ted has loved em-dashes (and semicolons) since before AI made them uncool, but in the current era they should be limited.
 
 ### Punctuation
 
@@ -109,7 +109,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### Citations
 
-- Good citation practice is both important and time consuming – skimping on time spent citing is a common failure mode, reducing both learning and scholarship.
+- Good citation practice is both important and time-consuming – skimping on time spent citing is a common failure mode, reducing both learning and scholarship.
 
 - AI can be great for finding citations but is not always great at interpreting figures; it is not a replacement for careful reading.
 
@@ -136,15 +136,15 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Question if a colon is needed in the title. Often the half after the colon only names the method or the dataset, which the abstract and keywords already carry.
 
-- Draft several titles and test them. Write a short list and ask your slack which they would click on.
+- Draft several titles and test them. Write a short list and ask the lab on Slack which they would click on.
 
-### Abstract Purpose
+### Abstract purpose
 
 - Delineate the narrative arc of the paper to a broad readership.
 
-### Abstract General Structure
+### Abstract structure
 
-- Sentences 1–2: Opening and gap. Introduce the scientific or clinical problem in accessible language and stating the unresolved problem or limitation in prior work. When the topic’s importance is self-evident, open directly with the gap (“Despite decades of neuroimaging research, how white matter develops along the length of major tracts in humans remains unknown”).
+- Sentences 1–2: Opening and gap. Introduce the scientific or clinical problem in accessible language and state the unresolved problem or limitation in prior work. When the topic’s importance is self-evident, open directly with the gap (“Despite decades of neuroimaging research, how white matter develops along the length of major tracts in humans remains unknown”).
 
 - Sentences 3–4: Approach. Say what was done, usually beginning “Here, we…”. Give total n, age range, the number of independent datasets, and specify whether the analysis was pre-registered.
 
@@ -152,7 +152,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Sentences 7–8: What it adds. Clearly explain how the result changes, sharpens, or extends prior understanding.
 
-- Final sentence: Broader implication. End with a strong single sentence giving the most important conclusion the data actually support (don’t over-reach). A common model is “Together, these results…” with calibrated verbs: suggest, offer insight into, highlight. Match the verb to the evidence: say “show” when the data show it, and keep “suggest” for interpretation.
+- Final sentence: Broader implication. End with a strong single sentence giving the most important conclusion the data actually support (don’t overreach). A common model is “Together, these results…” with calibrated verbs: suggest, offer insight into, highlight. Match the verb to the evidence: say “show” when the data show it, and keep “suggest” for interpretation.
 
 - Length: the sentence numbers above are typical positions, not fixed slots. Most lab abstracts run 150–250 words in 7–10 sentences. When the opening and gap take one sentence, the “Here, we” approach sentence moves up to sentence 2.
 
@@ -168,9 +168,9 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Using vague result language instead of being concrete.
 
-- Ending with a conclusion that over-reaches what the design supports.
+- Ending with a conclusion that overreaches what the design supports.
 
-- Including too much jargon-- acronyms, network names, or pipeline details.
+- Including too much jargon: acronyms, network names, or pipeline details.
 
 - A generic first sentence that could open any paper in the field (“Adolescence is a period of profound brain change”).
 
@@ -225,7 +225,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Clearly identify both the scientific gap and the conceptual or methodological obstacles that have blocked progress. The intro should answer: why does this matter, why has it remained unresolved, and why is it answerable now?
 
-- Define the problem, gap and hook, in the first paragraph or two. The hook is one sentence on what filling the gap would change. “This has not been studied” is a gap; “without this, we cannot tell whether X or Y” is the hook.
+- Define the problem, gap and hook in the first paragraph or two. The hook is one sentence on what filling the gap would change. “This has not been studied” is a gap; “without this, we cannot tell whether X or Y” is the hook.
 
 - A problem is NOT a topic. “White matter develops through adolescence” is a topic. “We do not know where along a tract white matter matures first, so models of adolescent plasticity have no spatial anchor” is a problem.
 
@@ -247,7 +247,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - At the end of the first paragraph (sometimes: the second paragraph), state the overall goal of the study and introduce the organizing framework. Model: “Here, we sought to test the hypothesis that…”
 
-- Middle paragraphs (usually paragraphs \#2–3, sometimes \#4): summarize the key gaps in knowledge, the obstacles that have blocked progress, and what now makes the question tractable.
+- Middle paragraphs (usually paragraphs 2–3, sometimes 4): summarize the key gaps in knowledge, the obstacles that have blocked progress, and what now makes the question tractable.
 
 - When there are several gaps, say how many (“This study addresses three major knowledge gaps”), give each its own paragraph, and end each with what is needed to close it.
 
@@ -255,13 +255,13 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - For software and data resources, state how many obstacles it addresses (“RBC addresses five major obstacles”), then give one paragraph per obstacle that ends with what the resource does about it.
 
-- Carry through gaps / obstacles from introduction into discussion using the same language.
+- Carry the gaps and obstacles from the Introduction through to the Discussion, in the same language.
 
 - A conditional prediction can turn the framework into a test (“If the adolescent critical period hypothesis is correct, inhibitory maturation should result in a developmental reduction in the E:I ratio”).
 
 - Last paragraph: explain how this study addresses the gap.
 
-- For hypothesis-driven papers, early in the last paragraph state the overarching hypothesis as specifically as possible, followed by 1–3 testable predictions that correspond to major results sections.
+- For hypothesis-driven papers, early in the last paragraph state the overarching hypothesis as specifically as possible, followed by 1–3 testable predictions that correspond to major Results subsections.
 
 - The last paragraph can often include a concise description of the major data resources or analytic methods that are critical for the study question. In this paragraph, preview hypotheses and analyses, not results.
 
@@ -296,11 +296,11 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### Purpose
 
-- Methods tell the reader what was done and *why*. This should be presented in enough detail to judge the analysis and to re-implement it independently. They are a scientific description, not instructions for running the code: those instructions belong in the project's replication guide (see below).
+- Methods tell the reader what was done and *why*, in enough detail to judge the analysis and to re-implement it independently. They are a scientific description, not instructions for running the code: those instructions belong in the project’s replication guide (see below).
 
 ### Methods versus the replication guide
 
-- Every PennLINC paper has two descriptions of the work, and each has its own job. The Methods say what was done and why. The replication guide (the project's GitHub Pages site, made from PennLINC/paper-template) says how to run the code, step by step.
+- Every PennLINC paper has two descriptions of the work, and each has its own job. The Methods say what was done and why. The replication guide (the project’s GitHub Pages site, made from PennLINC/paper-template) says how to run the code, step by step.
 
 - What goes in the Methods: the sample and how it was built, the measures, the models, the tests, every choice that could change a result and the reason for it, and tool names with versions. Write for an outside scientist with no access to our cluster.
 
@@ -310,19 +310,21 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### General principles
 
-- Mirror the Results. Describe analyses in the same order as the Results and with the same locked terms, so a reader can jump from a finding to how it was tested. Methods subheadings are plain labels ("Sample construction", "Developmental models"), not claims.
+- Mirror the Results. Describe analyses in the same order as the Results and with the same locked terms, so a reader can jump from a finding to how it was tested. Methods subheadings are plain labels (“Sample construction”, “Developmental models”), not claims.
 
-- Open each subsection with its purpose and accompanying rationale. The methods describe your thought process, not only what you did. One sentence at the start of a subsection should define what question the analysis answers; the steps follow. Lab example: "To evaluate whether age effects were enriched in superficial tract regions compared to deep regions of each tract, we adapted recently developed tools for network enrichment significance testing (NEST)..." (Luo 2026, *Nature Communications*).
+- Open each subsection with its purpose and accompanying rationale. The Methods describe your thought process, not only what you did. One sentence at the start of a subsection should define what question the analysis answers; the steps follow. Lab example: “To evaluate whether age effects were enriched in superficial tract regions compared to deep regions of each tract, we adapted recently developed tools for network enrichment significance testing (NEST)...” (Luo 2026, *Nature Communications*).
 
-- Justify every choice a reviewer might question, such as a threshold, parameter, atlas or covariate. One clause is usually enough. Lab example: "A value of k = 3 was chosen over higher values (i.e., k = 4–6) given that this basis complexity resulted in the lowest model Akaike information criterion (AIC) for the majority of cortical regions." (Sydnor 2023, *Nature Neuroscience*). Give the reason at the point of the choice, not only in the Discussion's limitations. Do not name the objection with a loaded word ("may appear arbitrary"), which plants the worry; state the choice and the reason.
+- Justify every choice a reviewer might question, such as a threshold, parameter, atlas or covariate. One clause is usually enough. Lab example: “A value of k = 3 was chosen over higher values (i.e., k = 4–6) given that this basis complexity resulted in the lowest model Akaike information criterion (AIC) for the majority of cortical regions.” (Sydnor 2023, *Nature Neuroscience*). Give the reason at the point of the choice, not only in the Discussion’s limitations. Do not name the objection with a loaded word (“may appear arbitrary”), which plants the worry; state the choice and the reason.
 
 - Describe the decision, not the command. Name each tool with its version, give the parameters that affect results and cite the method paper. Leave script names, flags, config files and file paths to the replication guide. For lab pipelines (fMRIPrep, QSIPrep, XCP-D, ASLPrep), adapt and smooth the boilerplate the pipeline generates, which is written to be reused but often not publication-quality.
 
-- "As previously described" needs a summary. Give one or two sentences on what was done before the citation, so the paper stands on its own.
+- “As previously described” needs a summary. Give one or two sentences on what was done before the citation, so the paper stands on its own.
 
 - If a method is new to many readers, add one plain sentence on what it assumes, or cite an accessible tutorial where they can learn it.
 
-- Avoid engineering-style citation call outs. These tend to be confusing and incomplete; for example “As in \[1\]”.
+- In general, avoid notation whenever possible. If notation is included, also assume many readers won’t read it and accompany it with accessible prose.
+
+- Avoid engineering-style citation callouts. These tend to be confusing and incomplete; for example, “As in [1]”.
 
 ### Recommended organization
 
@@ -330,25 +332,23 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Participants: one paragraph per dataset: who, how recruited, the kind of sample (community, clinical, population-representative), its role (discovery or replication) and the citation to the dataset paper. As always, cite the original dataset not subsequent uses of it.
 
-- Sample construction: exclusions in the order applied, with the number removed at each step in each dataset, ending at the final n. Pair it with a flowchart (CONSORT diagram) and a demographics table. Lab example: "The following exclusion and quality assurance criteria were applied successively in the order described below and are summarized in Fig. S6." (Luo 2026).
+- Sample construction: exclusions in the order applied, with the number removed at each step in each dataset, ending at the final n. Pair it with a flowchart (CONSORT diagram) and a demographics table. Lab example: “The following exclusion and quality assurance criteria were applied successively in the order described below and are summarized in Fig. S6.” (Luo 2026).
 
 - Acquisition: scanner, coil, sequence and key parameters for each dataset (TR, TE, voxel size, directions and b-values, scan length). Use a table when there are several datasets.
 
 - Image processing: preprocessing (pipeline and version), quality assurance (the metric and the cut-off), postprocessing and derived measures, then harmonization across sites or scanners if used (the method and which effects it preserved).
 
-- In general, avoid notation whenever possible. If notation is included, also assume many readers won’t read it and accompany it with accessible prose.
-
-- General approach to statistics: one short paragraph on the model family, standard covariates, multiple-comparison correction and the null model for spatial tests (such as spin tests), so later subsections need not repeat it. Sydnor 2025 (*Nature Neuroscience*) does this under "General approach to hypothesis testing".
+- General approach to statistics: one short paragraph on the model family, standard covariates, multiple-comparison correction and the null model for spatial tests (such as spin tests), so later subsections need not repeat it. Sydnor 2025 (*Nature Neuroscience*) does this under “General approach to hypothesis testing”.
 
 - One subsection per Results analysis: state the model explicitly (outcome, smooth and linear terms, covariates, random effects; an equation if it helps), the test and how significance was judged.
 
 - Sensitivity analyses: for each, the confound it addresses and what was changed.
 
-- Data and code availability: where the data are and how to get access; the code at github.com/PennLINC/\<project\> with a tagged release or Zenodo DOI; and the link to the project's replication guide.
+- Data and code availability: where the data are and how to get access; the code at `github.com/PennLINC/<project>` with a tagged release or Zenodo DOI; and the link to the project’s replication guide.
 
 ### Statistical reporting
 
-- For every test, give its name, whether it was one- or two-sided, the n and its unit (participants, regions, vertices), and the correction method with its threshold and the family it was applied over ("FDR Q \< 0.05 across 400 regions").
+- For every test, give its name, whether it was one- or two-sided, the n and its unit (participants, regions, vertices), and the correction method with its threshold and the family it was applied over (“FDR Q < 0.05 across 400 regions”).
 
 - Say how each effect size and interval reported in the Results was computed (for example, how a GAM age effect was converted to partial R²; as ever consider RESI).
 
@@ -364,9 +364,9 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### Common failure modes
 
-- Most important to avoid: An analysis reported in the Results with no Methods description.
+- Most important to avoid: an analysis reported in the Results with no Methods description.
 
-- "As previously described" with nothing else.
+- “As previously described” with nothing else.
 
 - Missing counts at exclusion steps, or a final n that differs between the Methods, Results, figures and demographics table.
 
@@ -374,11 +374,11 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Recipe creep: script names, CUBIC paths, command-line flags or job details in the Methods. These belong in the replication guide.
 
-- Prepositional pile-up in sample and acquisition sentences ("of", "in", "from" phrases stacked before the verb). Split the sentence, or move the detail into a table.
+- Prepositional pile-up in sample and acquisition sentences (“of”, “in”, “from” phrases stacked before the verb). Split the sentence, or move the detail into a table.
 
 - Choices with no reason given (why this atlas, this motion threshold, this k).
 
-- An order that does not match the Results, or a term that changes between sections ("S–A axis" in Results, "hierarchy rank" in Methods).
+- An order that does not match the Results, or a term that changes between sections (“S–A axis” in Results, “hierarchy rank” in Methods).
 
 - Findings reported in the Methods, or method details creeping into the Results.
 
@@ -390,7 +390,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Cell Press: STAR Methods uses fixed headings and a Key Resources Table that lists data, software and versions.
 
-- Check each journal's word limit and move detail that is not needed for replication to the Supplement, not out of the paper.
+- Check each journal’s word limit and move detail that is not needed for replication to the supplement, not out of the paper.
 
 ---
 
@@ -403,35 +403,35 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### General principles
 
-- Readers frequently get lost in results sections. An essential element of the results section is to provide a narrative structure that conveys your thought process as a scientist.
+- Readers frequently get lost in Results sections. An essential element of the Results is to provide a narrative structure that conveys your thought process as a scientist.
 
-- Overview paragraph. Especially in “results-first” journal format (where the methods come last; e.g., *Nature* portfolio journals). Open the Results section with a short orienting paragraph that names the sample(s), main metric(s), and the sequence of questions/tests.
+- Overview paragraph. Especially in “results-first” journal format (where the Methods come last; e.g., *Nature* portfolio journals). Open the Results section with a short orienting paragraph that names the sample(s), main metric(s), and the sequence of questions/tests.
 
 - Subheadings: these should concisely say the main “take home point” of the results described in detail below, so the reader can stay on track even if skimming.
 
-- Verb tense: avoid verb tense switches. Write the Results in past tense, with four exceptions: subheadings, figure titles (the opening one liner of the legend), the optional finding sentence that opens a legend panel, and established background facts.
+- Verb tense: avoid verb tense switches. Write the Results in past tense, with four exceptions: subheadings, figure titles (the opening one-liner of the legend), the optional finding sentence that opens a legend panel, and established background facts.
 
 - For hypothesis-driven papers, the first subsection after the opening overview should ideally establish the main pattern or strongest test of the central question. Sometimes a methods validation subsection must appear before this; that is ok but should be limited in length unless the paper’s main contribution is methodological.
 
-- The standard format for a subsection paragraph in the results section is the “results sandwich.” First, open each subsection with one sentence that links to the previous result and states the question or the prediction (“Having established X, we next asked whether…”). Second, use one jargon-free sentence to describe the methods used to evaluate the question described in the first sentence (avoid methodological citations here). Third, provide the results, alongside key statistics (see below) and a figure call out. Fourth, provide a simple, accessible description of what the result means; do not contextualize or cite other work.
+- The standard format for a subsection paragraph in the Results is the “results sandwich.” First, open each subsection with one sentence that links to the previous result and states the question or the prediction (“Having established X, we next asked whether…”). Second, use one jargon-free sentence to describe the methods used to evaluate the question described in the first sentence (avoid methodological citations here). Third, provide the results, alongside key statistics (see below) and a figure callout. Fourth, provide a simple, accessible description of what the result means; do not contextualize or cite other work.
 
 - End the results sentence (third above) on the finding. Readers expect the new point at the end of a sentence. Put the model details first and the result last (“Using GAMs with age as a smooth term, we found that connectivity declined in association cortex”), not the reverse.
 
 - State the result itself without hedges. The finding sentence reports what the data show, so it takes no “may” or “appears to”. Hedging belongs in the fourth slice of the sandwich and in the Discussion.
 
-- In the text, report only the key numbers needed to support the claim (n, and every key effect as a size with its uncertainty, such as a 95% CI; add the test statistic and p-value where the journal expects them). Avoid adding superfluous numerical data – this detracts from the narrative. Do not restate the full figure or table in prose. Try to ensure clean separation between what is presented in a figure legend and the main text of the results (see below).
+- In the text, report only the key numbers needed to support the claim (n, and every key effect as a size with its uncertainty, such as a 95% CI; add the test statistic and p-value where the journal expects them). Avoid adding superfluous numerical data – this detracts from the narrative. Do not restate the full figure or table in prose. Try to ensure clean separation between what is presented in a figure legend and the main text of the Results (see below).
 
 - Report key effects in a unit a reader can picture (variance explained, years of age, a standardized difference), and say plainly when an effect is small but reliable. Consider the robust effect size index (RESI), which puts different models on a common scale.
 
 - Replication, external validation, and robustness analyses should be highly visible when they strengthen the claim; do not bury them in the supplement. These are often reported in subsections at the end of Results. Report these under their own subheading when possible (“Findings replicate in an independent developmental cohort”).
 
-- Figure callouts in results text should appear in order (Figure 1A, 1B, 2A, etc) and be bolded in text; all figure panels should have a callout. Follow the journal’s callout style where it differs (Nature journals use “Fig. 2a”).
+- Figure callouts in the Results text should appear in order (Figure 1A, 1B, 2A, etc) and be bolded in text; all figure panels should have a callout. Follow the journal’s callout style where it differs (Nature journals use “Fig. 2a”).
 
 - Resource and software papers: a step-by-step walkthrough is fine, but every claim after it should still get a claim-style subheading (“Harmonization improves the generalizability of whole-brain developmental effect sizes”).
 
-### Figure Legends
+### Figure legends
 
-- Start each figure legend with a one-line title (in bold font, a full sentence) that states the figure’s claim, matching its Results subheading closely. Unlike the rest of the results, this one-liner (and subsequent one liners for each panel, see below) can be in present tense.
+- Start each figure legend with a one-line title (in bold font, a full sentence) that states the figure’s claim, matching its Results subheading closely. Unlike the rest of the Results, this one-liner (and the one-liners for each panel, see below) can be in present tense.
 
 - Make legends stand alone. A reader who sees only the figure and its legend should know what every panel plots, in which sample, and how to read every visual element, without opening the text.
 
@@ -455,11 +455,11 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### Common failure modes
 
-- Chronological "we did X, then Y" narration instead of a claim-driven sequence.
+- Chronological “we did X, then Y” narration instead of a claim-driven sequence.
 
-- Vague, method-labeled, or overly numerous subheadings - or no short orienting paragraph - so the logic of the section is hard to see. Examples to avoid: “Sensitivity analysis”, “Subtype demographics”.
+- Vague, method-labeled, or overly numerous subheadings, or no short orienting paragraph - so the logic of the section is hard to see. Examples to avoid: “Sensitivity analysis”, “Subtype demographics”.
 
-- Methods creep: too much implementation detail in Results that belongs in Methods or the supplement.
+- Methods creep: too much implementation detail in the Results that belongs in Methods or the supplement.
 
 - Reporting only significance without giving the reader the scale, direction, or precision of the effect.
 
@@ -482,9 +482,9 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ### General principles
 
-- Open by answering the central question and synthesizing the 2-4 main findings into one coherent message.
+- Open by answering the central question and synthesizing the 2–4 main findings into one coherent message.
 
-- Reconnect the results to the paper’s organizing framework (for example, developmental hierarchy, S-A axis, network architecture, or reproducible resource), not just to individual figures.
+- Reconnect the results to the paper’s organizing framework (for example, developmental hierarchy, S–A axis, network architecture, or reproducible resource), not just to individual figures.
 
 - Move quickly from “what we found” to “what this changes in the field.” When prior literature is mixed, explain why and how the present design resolves or sharpens the issue.
 
@@ -504,7 +504,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - First paragraph: direct answer to the overarching question; synthesize the main findings and tie them back to the framework or problem introduced in the Introduction. Model: restate the hypothesis or design (“We tested the hypothesis that…”), give the synthesized findings, then close with “Together, these results…” at the level of the framework. Needs to emphasize to reader “why this study is cool” / “why we should care”. State the answer plainly; save hedges for interpretation.
 
-- Next 2-3 paragraphs: interpret the major claims in order of importance, compare with the strongest relevant prior work, and explain what the study now clarifies, unifies, or revises. Do NOT reiterate results; goal is to put these results in context of prior work + describe how they advance the field. In short: results are study, not story.
+- Next 2–3 paragraphs: interpret the major claims in order of importance, compare with the strongest relevant prior work, and explain what the study now clarifies, unifies, or revises. Do NOT reiterate results; goal is to put these results in context of prior work + describe how they advance the field. In short: results are study, not story.
 
 - Address concurrent or conflicting studies head-on (“While this work was being prepared, a recent study reported…”), and explain the methodological difference that could account for any disagreement.
 
@@ -518,7 +518,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
   - The dismissal admits a limit and then waves it away (“the sample is small, but we are confident…”).
 
-- Final paragraph: broaden by one level to developmental, clinical, or methodological significance. Emphasize what these findings mean for future efforts – what are logical next steps, and what new avenues of investigation do they unlock? End with what the work enables or clarifies, not with hype. Check this paragraph against the claim-language list in the General guide: it is where causal and clinical language most often drifts past the results.
+- Final paragraph: broaden by one level to developmental, clinical, or methodological significance. Emphasize what these findings mean for future efforts – what are logical next steps, and what new avenues of investigation do they unlock? End with what the work enables or clarifies, not with hype. Check this paragraph against the [field-specific language](https://pennlinc.github.io/PennLINC_style/general/#field-specific-language-for-pennlinc) list in the General guide: it is where causal and clinical language most often drifts past the results.
 
 - For resource or methods papers, center the discussion on what obstacle was solved, what the resource enables, lessons learned, and the most important current adoption limits.
 
@@ -545,7 +545,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 ---
 
 ## PennLINC Writing Style Guide: Guidelines for AI Use in Writing
-*Updated 2026-12-17*
+*Updated 2026-12-18*
 
 ### Why we have this policy
 
@@ -553,7 +553,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Writing is an essential skill for becoming an independent scientist. Many PennLINC trainees hope to run a lab one day; in that role, you will spend your career judging and fixing text that you did not write: from students, from reviewers, and (increasingly) from AI. You can only do that if you know what the goal is (i.e., you know what good writing is). There is no replacement for learning by doing, which in turn requires that you develop your own intuition and style over time.
 
-- We are not banning AI: It is very useful for finding citations, critiquing, and formatting.
+- We are not banning AI: it is very useful for finding citations, critiquing, and formatting.
 
 ### Who do these guidelines apply to?
 
@@ -569,11 +569,11 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Each stage of the outline is reviewed with Ted.
 
-- A [standard workflow](https://pennlinc.github.io/docs/projectworkflow/ProjectStages/) exists for this: The first step of the outline is the figure outline + abstract. This outline then expands to a paragraph-level outline for each section (usually in this order: methods, results, intro, discussion)
+- A [standard workflow](https://pennlinc.github.io/docs/projectworkflow/ProjectStages/) exists for this: the first step of the outline is the figure outline + abstract. This outline then expands to a paragraph-level outline for each section (usually in this order: Methods, Results, Introduction, Discussion).
 
 - *AI should not be used for initial drafting of the outline*. It can be used to critique the outline after iterating with Ted.
 
-#### 2. We use AI as a Reviewer; it is not the Author
+#### 2. We use AI as a reviewer; it is not the author
 
 - The trainee writes the first draft of each section.
 
@@ -591,11 +591,11 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 #### 4. We disclose AI use transparently, both internally and externally
 
-- When writing, please disclose how you used AI to Ted and co-authors
+- When writing, please disclose to Ted and your co-authors how you used AI.
 
 - *Example*: “I wrote the draft of the Intro; Claude checked it against the house guide and provided comments that I integrated myself”
 
-- For papers going to co-authors (and ultimately for submission): clear + accurate disclosure of AI use is essential. Each journal may have its own standard, which should be adhered to, but in general over-disclosing is preferred.
+- For papers going to co-authors (and ultimately for submission): clear and accurate disclosure of AI use is essential. Each journal may have its own standard, which should be adhered to, but in general over-disclosing is preferred.
 
 - In the case where senior scientists (or trainees, in special cases) use AI to draft initial text, that should be clearly disclosed.
 

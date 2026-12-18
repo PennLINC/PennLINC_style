@@ -10,7 +10,7 @@ This is the PennLINC lab's house style for writing papers. It is written to teac
 
 Start with the **General** guide, which covers rules for every section of a paper. Then use the guide for the section you are working on:
 
-- [General (All Sections)](general/): sentences and paragraphs, whole-paper structure, claim language, words to watch, and citations.
+- [General (All Sections)](general/): sentences and paragraphs, whole-paper structure, field-specific language, words to watch, punctuation, and citations.
 - [Title and Abstract](abstract/)
 - [Introduction](introduction/)
 - [Methods](methods/)
@@ -21,7 +21,7 @@ Start with the **General** guide, which covers rules for every section of a pape
 
 ## Downloads
 
-- **Full guide in one file:** [PennLINC_Writing_Style_Guide.txt](downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" }. Every page of this site combined, ready to attach to an AI tool as context.
+- **Full guide in one file:** [PennLINC_Writing_Style_Guide.txt](downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" }. The General guide, the five section guides and the AI-use guidelines combined, ready to attach to an AI tool as context.
 
 ## Resources
 
