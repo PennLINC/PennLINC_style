@@ -1,0 +1,30 @@
+{%- if site.footer_content -%}
+  <p class="text-small mb-0">{{ site.footer_content }}</p>
+{%- endif -%}
+{%- if site.goatcounter_code -%}
+<p class="text-small text-grey-dk-000 mb-0" id="view-counter" hidden></p>
+<script>
+  /* Visible view counter from GoatCounter's public counter API.
+     Needs "Allow adding visitor counts on your website" switched on in GoatCounter's settings.
+     GoatCounter caches counts for up to a few hours. If the request fails, nothing is shown.
+     Use block comments only: the theme collapses this script onto one line. */
+  (function () {
+    var base = 'https://{{ site.goatcounter_code }}.goatcounter.com/counter/';
+    var el = document.getElementById('view-counter');
+    function get(path) {
+      return fetch(base + path + '.json').then(function (r) {
+        if (!r.ok) { throw new Error(r.status); }
+        return r.json();
+      }).then(function (d) { return d.count; });
+    }
+    var pagePath = encodeURIComponent(location.pathname);
+    Promise.all([
+      get(pagePath).catch(function () { return '0'; }),
+      get('TOTAL')
+    ]).then(function (c) {
+      el.textContent = 'Views of this page: ' + c[0] + ' · Views of the whole guide: ' + c[1];
+      el.hidden = false;
+    }).catch(function () {});
+  })();
+</script>
+{%- endif -%}

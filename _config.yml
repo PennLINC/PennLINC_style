@@ -15,6 +15,10 @@ search:
 aux_links:
   "PennLINC Lab Manual": "https://pennlinc.github.io/"
 
+# GoatCounter site code for page-view counts (https://<code>.goatcounter.com).
+# Delete this line to switch tracking and the counter off.
+goatcounter_code: pennlinc-style
+
 footer_content: "Shared under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>."
 
 exclude:
@@ -24,3 +28,4 @@ exclude:
   - Gemfile.lock
   - scripts
   - exemplars
+  - CITATION.cff
