@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Commenting on Drafts as a Co-author
-nav_order: 8
+nav_order: 9
 ---
 
 # PennLINC Writing Style Guide: Commenting on Drafts as a Co-author

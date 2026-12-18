@@ -16,6 +16,7 @@ Start with the **General** guide, which covers rules for every section of a pape
 - [Methods](methods/)
 - [Results and Figure Legends](results/)
 - [Discussion](discussion/)
+- [Cover Letters](cover-letters/)
 - [Commenting on Drafts as a Co-author](coauthor-comments/)
 - [Responding to Reviews](responding-to-reviews/)
 - [Guidelines for AI Use in Writing](ai-policy/)
@@ -23,7 +24,7 @@ Start with the **General** guide, which covers rules for every section of a pape
 
 ## Downloads
 
-- **Full guide in one file:** [PennLINC_Writing_Style_Guide.txt](downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" }. The General guide, the five section guides, the co-author commenting guide, the guide to responding to reviews and the AI-use guidelines combined, ready to attach to an AI tool as context.
+- **Full guide in one file:** [PennLINC_Writing_Style_Guide.txt](downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" }. The General guide, the five section guides, the cover letter guide, the co-author commenting guide, the guide to responding to reviews and the AI-use guidelines combined, ready to attach to an AI tool as context.
 
 ## Resources
 
