@@ -5,13 +5,13 @@ Website: https://pennlinc.github.io/PennLINC_style/
 License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## PennLINC Writing Style Guide: General (All Sections)
-*Updated 2026-12-14*
+*Updated 2026-12-18*
 
 ### Purpose
 
 - Rules that apply to every section, plus the parts of a paper that the four section guides do not cover: title-to-figure consistency, claim language, citations, and rules for AI-assisted editing.
 
-### Sentences and paragraphs
+### Sentences
 
 - Length. Aim for 25 words or fewer per sentence and break up any sentence over 35. The lab’s median sentence is 24 words, and about 15% run over 35.
 
@@ -21,13 +21,41 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Put the action in the verb. “We performed an examination of” becomes “We examined”; “has an effect on” becomes “affects”.
 
-- One idea per paragraph, stated in its first sentence. A reader who reads only first sentences should still follow the paper.
-
 - Parallel ideas get parallel form. Write compared findings, groups or predictions in the same grammatical shape and the same order every time. Example: “Sensorimotor connectivity increased with age, whereas in association cortex we found that connectivity declined” becomes “Connectivity increased with age in sensorimotor cortex and declined with age in association cortex.”
 
 - Define every term on first use in plain words. Ask a lab member from another project to mark the first place they got lost.
 
 - Voice. Use “we”. Use active voice when “we” did something the reader should notice; otherwise choose the form that keeps old information first. Passive can be ok where the doer/agent does not matter (“Scans were excluded if…”).
+
+- Put the main idea in the main clause. A subordinate clause (“Although…”, “While…”) demotes what it holds. In “Although association cortex matured later, all regions matured by age 20”, the later maturation is the weaker idea. If that is the finding, flip it: “Although all regions matured by age 20, association cortex matured later.”
+
+- Avoid prepositional pile-up. A chain of “of”, “in”, “for” and “with” phrases before the main verb buries the action (“Differences in the rate of maturation of connectivity in regions of association cortex…”). Shorten the chain (“association-cortex maturation rates”) or split the sentence. Methods and sample descriptions are where this happens most.
+
+- Many commas mean a long sentence. If a sentence needs commas to let the reader breathe, or you want a comma between the subject and its verb, split it.
+
+- Use a short, simple sentence for a key point. After two long sentences, a short one lands.
+
+### Paragraphs
+
+- One idea per paragraph, stated in its first sentence. A reader who reads only first sentences should still follow the paper.
+
+- Typical paragraph structure: topic sentence, body sentences, evidence, then a wrap sentence that closes the point and points to the next paragraph.
+
+- Five paragraph failures to avoid:
+
+  - Infinity: paragraphs that approach a full page of length; split it up.
+
+  - Hiccup: a string of one- or two-sentence paragraphs; combine them.
+
+  - Blindfold: the topic arrives in sentence three; delete the wind-up.
+
+  - Maze: body sentences with no connecting words (“however”, “by contrast”); add them.
+
+  - Cliff-hanger: ends on a citation or detail with no wrap sentence; add one.
+
+- Link paragraphs, not just sentences. End a paragraph with a wrap that names what comes next, or open the next one by restating what came before (“To test this, we…”). Putting two paragraphs side by side does not tell the reader how they connect.
+
+- When revising, do one focused revision pass just for connections. After moving paragraphs around, reread only the first and last sentence of each and fix the transitions. Reordering is the most common way links break.
 
 ### Whole-paper structure
 
@@ -41,7 +69,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Keep the signposts. “Here, we…”, “As described below,”, “Having established X, we next…” and “Together, these results…” carry the reader through the paper. They are not needless words.
 
-### Claim language for human neuroimaging
+### Field-specific language for PennLINC
 
 - “Develops”, “matures”, “trajectory”, “declines with age” imply change within a person and need longitudinal data. With cross-sectional data, write “age-related differences” or “older youth showed”.
 
@@ -59,13 +87,25 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - One hedge per claim, matched to the design (not “may potentially suggest a possible role”).
 
+- Hedge in both directions: do not hedge what the data show well. A finding replicated across independent datasets is stated plainly (“Connectivity declined with age in association cortex”), not as “may decline”. Hedges belong on interpretation, not on the result itself.
+
+- The plain sentence is the strongest form. Boosters like “clearly” and “undoubtedly” read as weaker than an unadorned statement and invite doubt.
+
 ### Word watch list
 
-- Lab tics: We tend to over-use these; would count and use sparingly. “critical/critically” (about 5 per paper), and “Notably”, “Importantly”, “Critically” as sentence openers.
+- Lab tics: We tend to over-use these; would count and use sparingly. “critical/critically” (about 5 per paper; that is too many!), and “Notably”, “Importantly”, “Critically” as sentence openers.
+
+- Potentially-condescending adverbs: “clearly”, “obviously”, “interestingly”. Usually the sentence is better with no adverb at all.
 
 - Novelty claims: “novel”, “first”, “to our knowledge”. Avoid claims of primacy.
 
 - Avoid AI-style: words include delve, pivotal, intricate, landscape, realm, tapestry, showcase, multifaceted, “it is important to note”. Ted has loved em-dashes (and semicolons) since before AI made them uncool -- but in the current era should be limited.
+
+### Punctuation
+
+- A semicolon must deliver a link. It tells the reader that the second clause develops the first. If the link is not obvious, use a period.
+
+- Use parentheses and dashes sparingly. A string of parentheticals reads as unfinished thinking; say how the aside fits, or cut it.
 
 ### Citations
 
@@ -77,25 +117,11 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Cite the primary finding rather than a review or a secondary report.
 
+- Reporting verbs carry a stance. “Smith described” is neutral, “Smith showed” or “discovered” agrees, and “Smith claimed” or “contends” keeps a distance. Choose the verb on purpose, and do not default to one favorite.
+
+- Frame a gap by what you add, not by what others failed to do. “Prior work has mapped X; how Y changes with age remains unknown” rather than “Prior studies have failed to account for Y.”
+
 - It is always good to go back to reconsider your citations multiple times as a paper evolves.
-
-### Using these guides as AI context
-
-- Give the AI all of the guides (or the webpage) as context. The rules below apply to every AI revision, whatever section it touches.
-
-- For trainee drafts, the AI gives comments only. It does not edit or rewrite the text, even with tracked changes (see the [Guidelines for AI Use in Writing](https://pennlinc.github.io/PennLINC_style/ai-policy/)). The rules below also apply to its comments and suggestions.
-
-- Never change numbers, statistics, sample sizes, citations, figure callouts, gene or region names, or the locked-terms list.
-
-- Never strengthen a claim. Do not move a verb up the claim-language list, and do not add “novel”, “first” or “critical”.
-
-- Do not add synonyms for a defined term to vary the wording.
-
-- Where the AI is allowed to edit, mark every change with tracked changes or a diff, and give a one-line reason for any change to meaning rather than style.
-
-- Strip the AI-style words in the watch list above.
-
-- Imitate the examples. Each section guide quotes lab papers; match their patterns.
 
 ---
 
