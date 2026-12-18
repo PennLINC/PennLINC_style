@@ -39,6 +39,14 @@ Lab papers that show the style in practice. The PDFs are shared under each publi
 - Meisler et al. (2026). Highly replicable multisite patterns of adolescent white matter maturation. *Neuron*, in press. [PDF (preprint)](https://github.com/PennLINC/PennLINC_style/raw/main/exemplars/Meisler_2026_bioRxiv.pdf) · [Journal](https://doi.org/10.1016/j.neuron.2026.09.021)
 - Zhao et al. (2023). ModelArray: An R package for statistical analysis of fixel-wise data. *NeuroImage*. [PDF](https://github.com/PennLINC/PennLINC_style/raw/main/exemplars/Zhao_2023_NeuroImage.pdf) · [PMC10119782](https://pmc.ncbi.nlm.nih.gov/articles/PMC10119782/)
 
+## How to cite this guide
+
+If you use or adapt this guide, please cite it:
+
+> Satterthwaite, T. D. (2026). *PennLINC Writing Style Guide* (Version 1.0). https://pennlinc.github.io/PennLINC_style/
+
+You can also get the citation in APA or BibTeX format from the **Cite this repository** button on the [GitHub repository](https://github.com/PennLINC/PennLINC_style) page.
+
 Suggested edits are welcome as an issue or a pull request on this site's GitHub repository.
 
 This guide is shared under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
