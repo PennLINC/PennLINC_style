@@ -27,7 +27,7 @@ nav_order: 11
 
 ## Who do these guidelines apply to?
 
-- Except in specific cases (where explicitly discussed), PennLINC lab grad students and post-docs are encouraged to follow this workflow for papers, grants and fellowship applications. If you wish to use AI in substantially different ways – including writing first drafts – please talk to Ted.
+- Except in specific cases (where explicitly discussed), PennLINC grad students and post-docs are encouraged to follow this workflow for papers, grants and fellowship applications. If you wish to use AI in substantially different ways – including writing first drafts – please talk to Ted.
 
 - These guidelines explicitly do *not* apply to senior scientists in the lab; they should discuss with Ted and tailor AI use according to their goals.
 
