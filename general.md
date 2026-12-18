@@ -17,7 +17,7 @@ nav_order: 2
 
 ## Purpose
 
-- Rules that apply to every section, plus the parts of a paper that the four section guides do not cover: title-to-figure consistency, claim language, citations, and rules for AI-assisted editing.
+- Rules that apply to every section, plus the parts of a paper that the four section guides do not cover: title-to-figure consistency, claim language, and citations.
 
 ## Sentences
 
