@@ -15,7 +15,7 @@ nav_order: 8
 1. TOC
 {:toc}
 
-**Full guide download:** to give an AI tool the whole style guide as context, download it as one file: [PennLINC_Writing_Style_Guide.md](../downloads/PennLINC_Writing_Style_Guide.md){: download="PennLINC_Writing_Style_Guide.md" }.
+**Full guide download:** to give an AI tool the whole style guide as context, download it as one file: [PennLINC_Writing_Style_Guide.txt](../downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" }.
 
 ## Why we have this policy
 

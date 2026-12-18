@@ -15,7 +15,7 @@ ORDER = [
     "discussion.md",
     "ai-policy.md",
 ]
-OUT = pathlib.Path("downloads/PennLINC_Writing_Style_Guide.md")
+OUT = pathlib.Path("downloads/PennLINC_Writing_Style_Guide.txt")
 
 HEADER = """# PennLINC Writing Style Guide (full guide)
 

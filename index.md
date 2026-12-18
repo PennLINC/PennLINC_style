@@ -17,10 +17,11 @@ Start with the **General** guide, which covers rules for every section of a pape
 - [Results and Figure Legends](results/)
 - [Discussion](discussion/)
 - [Guidelines for AI Use in Writing](ai-policy/)
+- [Instructions for AI Review](ai-review-instructions/)
 
 ## Downloads
 
-- **Full guide in one file:** [PennLINC_Writing_Style_Guide.md](downloads/PennLINC_Writing_Style_Guide.md){: download="PennLINC_Writing_Style_Guide.md" }. Every page of this site combined, ready to attach to an AI tool as context.
+- **Full guide in one file:** [PennLINC_Writing_Style_Guide.txt](downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" }. Every page of this site combined, ready to attach to an AI tool as context.
 
 ## Exemplar papers
 
