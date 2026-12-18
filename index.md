@@ -6,7 +6,7 @@ nav_order: 1
 
 # PennLINC Writing Style Guide
 
-This is the PennLINC lab's house style for writing papers. It is written to teach lab members how we write.
+This is PennLINC's house style for writing papers. It is written to teach lab members how we write.
 
 Start with the **General** guide, which covers rules for every section of a paper. Then use the guide for the section you are working on:
 
