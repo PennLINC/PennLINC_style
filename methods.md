@@ -7,7 +7,7 @@ nav_order: 5
 # PennLINC Writing Style Guide: Methods
 {: .no_toc}
 
-*Updated 2026-12-15*
+*Updated 2026-12-18*
 
 ## Table of contents
 {: .no_toc .text-delta }
@@ -35,11 +35,13 @@ nav_order: 5
 
 - Open each subsection with its purpose and accompanying rationale. The methods describe your thought process, not only what you did. One sentence at the start of a subsection should define what question the analysis answers; the steps follow. Lab example: "To evaluate whether age effects were enriched in superficial tract regions compared to deep regions of each tract, we adapted recently developed tools for network enrichment significance testing (NEST)..." (Luo 2026, *Nature Communications*).
 
-- Justify every choice a reviewer might question, such as a threshold, parameter, atlas or covariate. One clause is usually enough. Lab example: "A value of k = 3 was chosen over higher values (i.e., k = 4–6) given that this basis complexity resulted in the lowest model Akaike information criterion (AIC) for the majority of cortical regions." (Sydnor 2023, *Nature Neuroscience*).
+- Justify every choice a reviewer might question, such as a threshold, parameter, atlas or covariate. One clause is usually enough. Lab example: "A value of k = 3 was chosen over higher values (i.e., k = 4–6) given that this basis complexity resulted in the lowest model Akaike information criterion (AIC) for the majority of cortical regions." (Sydnor 2023, *Nature Neuroscience*). Give the reason at the point of the choice, not only in the Discussion's limitations. Do not name the objection with a loaded word ("may appear arbitrary"), which plants the worry; state the choice and the reason.
 
 - Describe the decision, not the command. Name each tool with its version, give the parameters that affect results and cite the method paper. Leave script names, flags, config files and file paths to the replication guide. For lab pipelines (fMRIPrep, QSIPrep, XCP-D, ASLPrep), adapt and smooth the boilerplate the pipeline generates, which is written to be reused but often not publication-quality.
 
 - "As previously described" needs a summary. Give one or two sentences on what was done before the citation, so the paper stands on its own.
+
+- If a method is new to many readers, add one plain sentence on what it assumes, or cite an accessible tutorial where they can learn it.
 
 - Avoid engineering-style citation call outs. These tend to be confusing and incomplete; for example “As in \[1\]”.
 
@@ -92,6 +94,8 @@ nav_order: 5
 - Tool names without versions, or versions, parameters or sample sizes that differ from the replication guide or the released code.
 
 - Recipe creep: script names, CUBIC paths, command-line flags or job details in the Methods. These belong in the replication guide.
+
+- Prepositional pile-up in sample and acquisition sentences ("of", "in", "from" phrases stacked before the verb). Split the sentence, or move the detail into a table.
 
 - Choices with no reason given (why this atlas, this motion threshold, this k).
 
