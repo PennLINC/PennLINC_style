@@ -31,7 +31,7 @@ nav_order: 4
 
 - Clearly identify both the scientific gap and the conceptual or methodological obstacles that have blocked progress. The intro should answer: why does this matter, why has it remained unresolved, and why is it answerable now?
 
-- Define the problem, gap and hook in the first paragraph or two. The hook is one sentence on what filling the gap would change. “This has not been studied” is a gap; “without this, we cannot tell whether X or Y” is the hook.
+- Define the problem in the first paragraph, then the gap and hook in paragraphs 2–3. The hook is one sentence on what filling the gap would change. “This has not been studied” is a gap; “without this, we cannot tell whether X or Y” is the hook.
 
 - A problem is NOT a topic. “White matter develops through adolescence” is a topic. “We do not know where along a tract white matter matures first, so models of adolescent plasticity have no spatial anchor” is a problem.
 

@@ -43,7 +43,7 @@ nav_order: 7
 
 - First paragraph: direct answer to the overarching question; synthesize the main findings and tie them back to the framework or problem introduced in the Introduction. Model: restate the hypothesis or design (“We tested the hypothesis that…”), give the synthesized findings, then close with “Together, these results…” at the level of the framework. Needs to emphasize to reader “why this study is cool” / “why we should care”. State the answer plainly; save hedges for interpretation.
 
-- Next 2–3 paragraphs: interpret the major claims in order of importance, compare with the strongest relevant prior work, and explain what the study now clarifies, unifies, or revises. Do NOT reiterate results; goal is to put these results in context of prior work + describe how they advance the field. In short: results are study, not story.
+- Next 2–3 paragraphs: interpret the major claims in order of importance, compare with the strongest relevant prior work, and explain what the study now clarifies, unifies, or revises. Do NOT reiterate results; goal is to put these results in context of prior work + describe how they advance the field.
 
 - Address concurrent or conflicting studies head-on (“While this work was being prepared, a recent study reported…”), and explain the methodological difference that could account for any disagreement.
 
