@@ -7,7 +7,7 @@ nav_order: 6
 # PennLINC Writing Style Guide: Results and Figure Legends
 {: .no_toc}
 
-*Updated 2026-12-15*
+*Updated 2026-12-18*
 
 ## Table of contents
 {: .no_toc .text-delta }
@@ -32,6 +32,10 @@ nav_order: 6
 - For hypothesis-driven papers, the first subsection after the opening overview should ideally establish the main pattern or strongest test of the central question. Sometimes a methods validation subsection must appear before this; that is ok but should be limited in length unless the paper’s main contribution is methodological.
 
 - The standard format for a subsection paragraph in the results section is the “results sandwich.” First, open each subsection with one sentence that links to the previous result and states the question or the prediction (“Having established X, we next asked whether…”). Second, use one jargon-free sentence to describe the methods used to evaluate the question described in the first sentence (avoid methodological citations here). Third, provide the results, alongside key statistics (see below) and a figure call out. Fourth, provide a simple, accessible description of what the result means; do not contextualize or cite other work.
+
+- End the results sentence (third above) on the finding. Readers expect the new point at the end of a sentence. Put the model details first and the result last (“Using GAMs with age as a smooth term, we found that connectivity declined in association cortex”), not the reverse.
+
+- State the result itself without hedges. The finding sentence reports what the data show, so it takes no “may” or “appears to”. Hedging belongs in the fourth slice of the sandwich and in the Discussion.
 
 - In the text, report only the key numbers needed to support the claim (n, and every key effect as a size with its uncertainty, such as a 95% CI; add the test statistic and p-value where the journal expects them). Avoid adding superfluous numerical data – this detracts from the narrative. Do not restate the full figure or table in prose. Try to ensure clean separation between what is presented in a figure legend and the main text of the results (see below).
 
