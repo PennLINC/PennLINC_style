@@ -33,7 +33,7 @@ nav_order: 8
 
 ## Four guidelines for AI use in writing papers at PennLINC
 
-### 1. We write the outline ourselves.
+### 1. We write the outline ourselves
 
 - The standard PennLINC workflow always starts with an outline, which is easier to adjust and iterate on than full text.
 
