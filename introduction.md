@@ -7,7 +7,7 @@ nav_order: 4
 # PennLINC Writing Style Guide: Introduction
 {: .no_toc}
 
-*Updated 2026-12-14*
+*Updated 2026-12-18*
 
 ## Table of contents
 {: .no_toc .text-delta }
@@ -25,11 +25,23 @@ nav_order: 4
 
 - Introduce the organizing framework and overall goal early. Define the framework in accessible language before using field-specific shorthand.
 
+- Keep the stage small. Count the concepts the Introduction brings in. Each is a character the Discussion will need to bring back or explain; aim for two or three main ones.
+
+- Define terms for the reader you are writing for. Decide whether the main reader works in the subfield or next to it, and add a short definition only where that reader needs one.
+
 - Clearly identify both the scientific gap and the conceptual or methodological obstacles that have blocked progress. The intro should answer: why does this matter, why has it remained unresolved, and why is it answerable now?
+
+- Define the problem, gap and hook, in the first paragraph or two. The hook is one sentence on what filling the gap would change. “This has not been studied” is a gap; “without this, we cannot tell whether X or Y” is the hook.
+
+- A problem is NOT a topic. “White matter develops through adolescence” is a topic. “We do not know where along a tract white matter matures first, so models of adolescent plasticity have no spatial anchor” is a problem.
+
+- Name the kind of gap. Four main types: (1) nothing is known; (2) existing methods fall short (too few cortical territories, cross-sectional data only); (3) the field disagrees; (4) the field relies on an assumption nobody has tested. Saying which kind the paper addresses shows the reader why the design fits.
 
 - When it materially sharpens the argument, briefly connect human findings to mechanistic work in animal systems or other modalities; do not force this bridge.
 
 - Keep the literature review selective and strategic. Use citations to scaffold the argument, not to prove exhaustiveness; prioritize seminal work, strong recent evidence, and areas of disagreement.
+
+- Any background should be framed as knowledge claims, paired with gaps and hooks. Before drafting the middle paragraphs, write one “We know that…” line per paragraph, ending with “We do not know…” (the gap) and “This matters because…” (the hook). If a “We know” line does not lead toward the gap, cut that paragraph – this is what prevents the introduction from turning into a review.
 
 - Length: aim for 4–6 paragraphs (about 600–900 words). If background on a measure or method needs more than one paragraph, move it to Methods.
 
