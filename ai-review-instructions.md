@@ -17,11 +17,15 @@ nav_order: 9
 
 ## How to use this page
 
-- To run a review: (1) fill in the fields below; (2) attach your draft, the [full PennLINC Writing Style Guide](https://pennlinc.github.io/PennLINC_style/downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" } (one file) and the PDFs from the [folder of exemplar papers](https://github.com/PennLINC/PennLINC_style/tree/main/exemplars); (3) paste this whole page, fields included, as your message.
+- To run a review: (1) fill in the fields below; (2) attach your draft, the [full PennLINC Writing Style Guide](https://pennlinc.github.io/PennLINC_style/downloads/PennLINC_Writing_Style_Guide.txt){: download="PennLINC_Writing_Style_Guide.txt" } (one file) and the PDFs from the [folder of exemplar papers](https://github.com/PennLINC/PennLINC_style/tree/main/exemplars); (3) paste everything below the dashed line, fields included, as your message.
 
 - If your AI tool cannot take attachments, paste the text of the downloaded guide instead. Do not give it only the link: many AI tools cannot open links, or read only the first page, without saying so. The website is the source of truth if a downloaded copy is out of date, so download a fresh copy for each review.
 
 - Use this page only for the lab's own drafts, under the lab's [Guidelines for AI Use in Writing](../ai-policy/).
+
+## Paste All Below This Line
+
+<hr style="border: 0; border-top: 3px dashed #959396; margin: 1.5rem 0;">
 
 ## Fill in before pasting
 
