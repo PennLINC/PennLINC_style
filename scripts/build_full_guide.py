@@ -13,6 +13,7 @@ ORDER = [
     "methods.md",
     "results.md",
     "discussion.md",
+    "cover-letters.md",
     "coauthor-comments.md",
     "responding-to-reviews.md",
     "ai-policy.md",
