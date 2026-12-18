@@ -100,7 +100,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 ---
 
 ## PennLINC Writing Style Guide: Title and Abstract
-*Updated 2026-12-14*
+*Updated 2026-12-18*
 
 ### Title
 
@@ -108,9 +108,13 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Keep it under ~15 words, with no new acronyms, and tie it to the paper’s one central contribution.
 
+- Question if a colon is needed in the title. Often the half after the colon only names the method or the dataset, which the abstract and keywords already carry.
+
+- Draft several titles and test them. Write a short list and ask your slack which they would click on.
+
 ### Abstract Purpose
 
-- Delineate the narrative arc of the paper to a broad readership
+- Delineate the narrative arc of the paper to a broad readership.
 
 ### Abstract General Structure
 
@@ -122,7 +126,7 @@ License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 - Sentences 7–8: What it adds. Clearly explain how the result changes, sharpens, or extends prior understanding.
 
-- Final sentence: Broader implication. End with a strong single sentence giving the most important conclusion the data actually support (don’t over-reach). A common model is “Together, these results…” with calibrated verbs: suggest, offer insight into, highlight.
+- Final sentence: Broader implication. End with a strong single sentence giving the most important conclusion the data actually support (don’t over-reach). A common model is “Together, these results…” with calibrated verbs: suggest, offer insight into, highlight. Match the verb to the evidence: say “show” when the data show it, and keep “suggest” for interpretation.
 
 - Length: the sentence numbers above are typical positions, not fixed slots. Most lab abstracts run 150–250 words in 7–10 sentences. When the opening and gap take one sentence, the “Here, we” approach sentence moves up to sentence 2.
 
