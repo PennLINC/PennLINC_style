@@ -23,15 +23,15 @@ nav_order: 3
 
 - Question if a colon is needed in the title. Often the half after the colon only names the method or the dataset, which the abstract and keywords already carry.
 
-- Draft several titles and test them. Write a short list and ask your slack which they would click on.
+- Draft several titles and test them. Write a short list and ask the lab on Slack which they would click on.
 
-## Abstract Purpose
+## Abstract purpose
 
 - Delineate the narrative arc of the paper to a broad readership.
 
-## Abstract General Structure
+## Abstract structure
 
-- Sentences 1–2: Opening and gap. Introduce the scientific or clinical problem in accessible language and stating the unresolved problem or limitation in prior work. When the topic’s importance is self-evident, open directly with the gap (“Despite decades of neuroimaging research, how white matter develops along the length of major tracts in humans remains unknown”).
+- Sentences 1–2: Opening and gap. Introduce the scientific or clinical problem in accessible language and state the unresolved problem or limitation in prior work. When the topic’s importance is self-evident, open directly with the gap (“Despite decades of neuroimaging research, how white matter develops along the length of major tracts in humans remains unknown”).
 
 - Sentences 3–4: Approach. Say what was done, usually beginning “Here, we…”. Give total n, age range, the number of independent datasets, and specify whether the analysis was pre-registered.
 
@@ -39,7 +39,7 @@ nav_order: 3
 
 - Sentences 7–8: What it adds. Clearly explain how the result changes, sharpens, or extends prior understanding.
 
-- Final sentence: Broader implication. End with a strong single sentence giving the most important conclusion the data actually support (don’t over-reach). A common model is “Together, these results…” with calibrated verbs: suggest, offer insight into, highlight. Match the verb to the evidence: say “show” when the data show it, and keep “suggest” for interpretation.
+- Final sentence: Broader implication. End with a strong single sentence giving the most important conclusion the data actually support (don’t overreach). A common model is “Together, these results…” with calibrated verbs: suggest, offer insight into, highlight. Match the verb to the evidence: say “show” when the data show it, and keep “suggest” for interpretation.
 
 - Length: the sentence numbers above are typical positions, not fixed slots. Most lab abstracts run 150–250 words in 7–10 sentences. When the opening and gap take one sentence, the “Here, we” approach sentence moves up to sentence 2.
 
@@ -55,9 +55,9 @@ nav_order: 3
 
 - Using vague result language instead of being concrete.
 
-- Ending with a conclusion that over-reaches what the design supports.
+- Ending with a conclusion that overreaches what the design supports.
 
-- Including too much jargon-- acronyms, network names, or pipeline details.
+- Including too much jargon: acronyms, network names, or pipeline details.
 
 - A generic first sentence that could open any paper in the field (“Adolescence is a period of profound brain change”).
 

@@ -31,7 +31,7 @@ nav_order: 4
 
 - Clearly identify both the scientific gap and the conceptual or methodological obstacles that have blocked progress. The intro should answer: why does this matter, why has it remained unresolved, and why is it answerable now?
 
-- Define the problem, gap and hook, in the first paragraph or two. The hook is one sentence on what filling the gap would change. “This has not been studied” is a gap; “without this, we cannot tell whether X or Y” is the hook.
+- Define the problem in the first paragraph, then the gap and hook in paragraphs 2–3. The hook is one sentence on what filling the gap would change. “This has not been studied” is a gap; “without this, we cannot tell whether X or Y” is the hook.
 
 - A problem is NOT a topic. “White matter develops through adolescence” is a topic. “We do not know where along a tract white matter matures first, so models of adolescent plasticity have no spatial anchor” is a problem.
 
@@ -53,7 +53,7 @@ nav_order: 4
 
 - At the end of the first paragraph (sometimes: the second paragraph), state the overall goal of the study and introduce the organizing framework. Model: “Here, we sought to test the hypothesis that…”
 
-- Middle paragraphs (usually paragraphs \#2–3, sometimes \#4): summarize the key gaps in knowledge, the obstacles that have blocked progress, and what now makes the question tractable.
+- Middle paragraphs (usually paragraphs 2–3, sometimes 4): summarize the key gaps in knowledge, the obstacles that have blocked progress, and what now makes the question tractable.
 
 - When there are several gaps, say how many (“This study addresses three major knowledge gaps”), give each its own paragraph, and end each with what is needed to close it.
 
@@ -61,13 +61,13 @@ nav_order: 4
 
 - For software and data resources, state how many obstacles it addresses (“RBC addresses five major obstacles”), then give one paragraph per obstacle that ends with what the resource does about it.
 
-- Carry through gaps / obstacles from introduction into discussion using the same language.
+- Carry the gaps and obstacles from the Introduction through to the Discussion, in the same language.
 
 - A conditional prediction can turn the framework into a test (“If the adolescent critical period hypothesis is correct, inhibitory maturation should result in a developmental reduction in the E:I ratio”).
 
 - Last paragraph: explain how this study addresses the gap.
 
-- For hypothesis-driven papers, early in the last paragraph state the overarching hypothesis as specifically as possible, followed by 1–3 testable predictions that correspond to major results sections.
+- For hypothesis-driven papers, early in the last paragraph state the overarching hypothesis as specifically as possible, followed by 1–3 testable predictions that correspond to major Results subsections.
 
 - The last paragraph can often include a concise description of the major data resources or analytic methods that are critical for the study question. In this paragraph, preview hypotheses and analyses, not results.
 
