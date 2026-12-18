@@ -25,6 +25,10 @@ nav_order: 8
 
 - This page focuses on the letter that goes with a first submission.
 
+## Example letters
+
+- Example letters from recent lab papers are on the lab Notion: [example cover letters](https://app.notion.com/p/Examples-of-Cover-Letters-To-Editors-for-Paper-Submissions-43a2e9b4cd198057874fc485800052b2) (lab members only). Read these before you start.
+
 ## Before you write
 
 - The first author drafts the letter once the manuscript is close to final. Ted revises and signs it, usually with the first author co-signing it.
@@ -88,10 +92,6 @@ nav_order: 8
 - Many journals ask for suggested reviewers, either in the letter or in the submission system; if there are specific fields in the submission system do not include those names here. Suggest people who can judge both the question and the methods, with their affiliation, email, and area of expertise.
 
 - We have never suggested excluding a reviewer. If you think someone should be excluded, discuss it with Ted first.
-
-## Example letters
-
-- Example letters from recent lab papers are on the lab Notion: [example cover letters](https://app.notion.com/p/Examples-of-Cover-Letters-To-Editors-for-Paper-Submissions-43a2e9b4cd198057874fc485800052b2) (lab members only). Read these before you start.
 
 ## Final check
 
