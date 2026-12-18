@@ -10,7 +10,7 @@ This is the PennLINC lab's house style for writing papers. It is written to teac
 
 Start with the **General** guide, which covers rules for every section of a paper. Then use the guide for the section you are working on:
 
-- [General (All Sections)](general/): sentences and paragraphs, whole-paper structure, field-specific language, words to watch, punctuation, and citations.
+- [General (All Sections)](general/)
 - [Title and Abstract](abstract/)
 - [Introduction](introduction/)
 - [Methods](methods/)
